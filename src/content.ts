@@ -1,7 +1,7 @@
 
 export const profile = {
   name: "Harry Mariscotes",
-  tagline: "Computer Science graduate. I build.",
+  tagline: "Computer Science graduate.",
   intro:
     "I build full-stack web apps in TypeScript, Node.js, React and SQL, and write automated tests alongside the code. I graduated from the University of Canterbury in 2024 and have worked in Scrum teams on projects like a sports-team app and a charging-station routing app.",
   location: "Christchurch, New Zealand",
@@ -58,6 +58,5 @@ export const skills = [
 
 export const background = [
   { when: "Dec 2024", what: "Bachelor of Computer Science, University of Canterbury" },
-  // { when: "Feb 2023 – Nov 2024", what: "Student Mentor, University of Canterbury. I helped new students settle into university life." },
-  // { when: "2022 – now", what: "Kitchen Hand Assistant, Bupa Parkstone Care Home" },
+
 ];

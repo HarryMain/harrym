@@ -60,8 +60,7 @@ export default function App() {
                 Email me
               </a>
             </div>
-            <figure aria-label="A short test scenario about Harry" className="mt-12 border-l-4 border-accent bg-surface px-5 py-4 font-mono text-[0.8rem] leading-7 sm:text-sm">
-              {scenario.map((s, i) => (
+                <figure className="mt-12 border-l-4 border-accent bg-surface px-5 py-4 font-mono text-[0.8rem] leading-7 sm:text-sm">              {scenario.map((s, i) => (
                 <p key={s.kw + i} className="step" style={{ paddingLeft: `${s.indent * 1.25}rem`, animationDelay: `${0.4 + i * 0.35}s` }}>
                   <span className="font-semibold text-accent">{s.kw}</span> {s.text}
                 </p>
@@ -69,7 +68,7 @@ export default function App() {
             </figure>
           </div>
           {profile.photo && (
-            <img src={profile.photo} alt={`Portrait of ${profile.name}`} className="h-44 w-44 rounded-full object-cover md:h-56 md:w-56" />
+            <img src={profile.photo} alt={profile.name} className="h-44 w-44 rounded-full object-cover md:h-56 md:w-56" />
           )}
         </section>
 
@@ -115,7 +114,7 @@ export default function App() {
         </Section>
 
         <Section id="contact" title="Contact">
-          <p className="max-w-xl text-lg">I’m looking for a junior developer or tester role. Email is the quickest way to reach me.</p>
+          <p className="max-w-xl text-lg">I’m looking for a junior developer or graduate role. Email is the quickest way to reach me.</p>
           <ul className="mt-6 flex flex-wrap gap-x-8 gap-y-3 font-medium">
             <li>
               <a href={`mailto:${profile.email}`} className={linkClass}>
