@@ -1,7 +1,7 @@
 
 export const profile = {
   name: "Harry Mariscotes",
-  tagline: "Computer Science graduate.",
+  tagline: "Computer Science Graduate",
   intro:
     "I build full-stack web apps in TypeScript, Node.js, React and SQL, and write automated tests alongside the code. I graduated from the University of Canterbury in 2024 and have worked in Scrum teams on projects like a sports-team app and a charging-station routing app.",
   location: "Christchurch, New Zealand",
