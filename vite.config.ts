@@ -4,6 +4,6 @@ import tailwindcss from "@tailwindcss/vite";
 
 
 export default defineConfig({
-  base: "/harrymariscotes/",
+  base: "/harrym/",
   plugins: [react(), tailwindcss()],
 });
