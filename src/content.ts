@@ -1,7 +1,7 @@
 
 export const profile = {
   name: "Harry Mariscotes",
-  tagline: "Computer Science graduate. I build and test web apps.",
+  tagline: "Computer Science graduate. I build.",
   intro:
     "I build full-stack web apps in TypeScript, Node.js, React and SQL, and write automated tests alongside the code. I graduated from the University of Canterbury in 2024 and have worked in Scrum teams on projects like a sports-team app and a charging-station routing app.",
   location: "Christchurch, New Zealand",
@@ -54,11 +54,10 @@ export const skills = [
   { label: "Web and backend", items: "Node.js, Express, React, Next.js, Vite, Spring, REST APIs, JWT, Tailwind CSS, Bootstrap" },
   { label: "Databases", items: "MySQL" },
   { label: "Testing and delivery", items: "Cucumber, Java unit tests, CI/CD, Git, GitLab, Scrum" },
-  { label: "Tools", items: "AI coding assistants" },
 ];
 
 export const background = [
   { when: "Dec 2024", what: "Bachelor of Computer Science, University of Canterbury" },
-  { when: "Feb 2023 – Nov 2024", what: "Student Mentor, University of Canterbury. I helped new students settle into university life." },
-  { when: "2022 – now", what: "Kitchen Hand Assistant, Bupa Parkstone Care Home" },
+  // { when: "Feb 2023 – Nov 2024", what: "Student Mentor, University of Canterbury. I helped new students settle into university life." },
+  // { when: "2022 – now", what: "Kitchen Hand Assistant, Bupa Parkstone Care Home" },
 ];
