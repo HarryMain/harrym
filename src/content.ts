@@ -8,7 +8,7 @@ export const profile = {
   email: "harrymariscotes1@gmail.com",
   linkedin: "https://www.linkedin.com/in/harry-mariscotes-9bb3a1243",
   github: "",
-  photo: "/pic.jpg",
+  photo: "pic.jpg",
 };
 
 export const scenario = [
